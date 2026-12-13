@@ -3,12 +3,20 @@
 
 <head>
 
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1XV6NYR8XS"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
 
+        gtag('config', 'G-1XV6NYR8XS');
+    </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
+    <meta name="description" content="Varun Yerram is a PhD student at NYU's Center for Data Science working on new architectures and training objectives for language models." />
     <meta name="author" content="" />
-    <title>Varun</title>
+    <title>Varun Yerram</title>
     <!-- Favicon-->
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
     <!-- Core theme CSS (includes Bootstrap)-->
@@ -20,6 +28,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@700&display=swap" rel="stylesheet">
 
@@ -44,7 +53,6 @@
                     <i class="fa-solid fa-bars"></i>
                 </a>
                 <div class="trigger">
-                    <a class="page-link" href="/publications.html">Publications</a>
                     <a class="page-link" href="assets/ResearchCV.pdf">CV</a>
                     <a onclick="toggleDarkMode()" class="page-link"> <i class="fa-solid fa-circle-half-stroke"
                             id="dark-toggle" style="color: black;"></i> </a>
@@ -68,20 +76,19 @@
                         <td style="width: 31%;">
                             <figure>
 
-                                <img src="assets/profile.png" alt="you_cant_see_me"
-                                    id="myphoto" style="margin: 10px 0px; width: 210px;" name="fox" />
+                                <img src="assets/profile_nyc.jpg" alt="you_cant_see_me"
+                                    id="myphoto" style="margin: 10px 0px; width: 240px;" name="fox" />
 
                                 <figcaption style="text-align: left; width: 80%;">
-                                    <a href="https://www.linkedin.com/in/yvarun25221/"><i
-                                            class="fa-brands fa-linkedin-in fa-xl logo"></i></a>
                                     <a href="https://scholar.google.com/citations?user=35fB7IIAAAAJ&hl=en"><i
                                             class="ai ai-google-scholar fa-xl logo"></i></a>
-                                    <a href="https://github.com/Varun221"><i
-                                            class="fa-brands fa-github fa-xl logo"></i></a>
-                                    <a href="yerram.varun@gmail.com"><i class="fa-brands fa-google fa-xl logo"></i></a>
-                                    <a href="y.varun@nyu.edu"><i class="fa-solid fa-envelope fa-xl logo"></i></a>
                                     <a href="https://twitter.com/whyyvarun"><i
                                             class="fa-brands fa-twitter fa-xl logo"></i></a>
+                                    <a href="https://github.com/Varun221"><i
+                                            class="fa-brands fa-github fa-xl logo"></i></a>
+                                    <a href="https://www.linkedin.com/in/yvarun25221/"><i
+                                            class="fa-brands fa-linkedin-in fa-xl logo"></i></a>
+                                    <p class="contact-email"><i class="fa-solid fa-envelope"></i>&nbsp; y.varun [at] nyu [dot] edu</p>
                                 </figcaption>
 
                             </figure>
@@ -91,207 +98,85 @@
                                 Hello! I am Varun, a PhD student at New York University's Center for Data Science,
                                 advised
                                 by <a href="https://eunsol.github.io/">Prof. Eunsol Choi</a> and
-                                <a href="https://hhexiy.github.io/">Prof. He He</a>.
+                                <a href="https://hhexiy.ai/">Prof. He He</a>.
 
                                 <br><br>
 
-                                I spent two years at Google DeepMind, India as a pre-doctoral researcher working on
-                                making
-                                LLMs <a href="https://neurips.cc/virtual/2024/poster/93684"> better </a> and
-                                <a href="https://arxiv.org/abs/2402.09360">faster</a>. I was fortunate
-                                to work with brilliant researchers in the Machine
-                                Learning and Optimizations team led by <a href="https://www.prateekjain.org/">Dr.
-                                    Prateek Jain</a>. During my time there,
-                                I worked on extracting unsupervised feedback
-                                from text to improve LLMs at various tasks with <i>Time-Reversed Models</i>, advised by
-                                <a href="https://research.google/people/karthikeyanshanmugam/?&type=google"> Dr.
-                                    Karthikeyan Shanmugam
-                                </a> and <a href="https://research.google/people/108152/?&type=google">Dr. Arun
-                                    Suggala</a>. 
-                                
-                                In addition, I have worked on optimizing the attention layers for <span style="font-weight: 600;">million-context</span>
-                                models to enable efficient inference. I also developed methods to accelerate the FFN and SoftMax 
-                                layers under the guidance of 
+                                Previously, I was a pre-doctoral researcher at Google DeepMind in the Machine Learning
+                                and Optimizations team led by <a href="https://www.prateekjain.org/">Dr. Prateek Jain</a>.
+                                I worked on <a href="https://neurips.cc/virtual/2024/poster/93684"><i>Time-Reversed Models</i></a>,
+                                advised by
+                                <a href="https://research.google/people/karthikeyanshanmugam/?&type=google">Dr. Karthikeyan Shanmugam</a>
+                                and <a href="https://research.google/people/108152/?&type=google">Dr. Arun Suggala</a>
+                                and on various <a href="https://arxiv.org/abs/2402.09360">inference efficiency</a> efforts
+                                including the
+                                <a href="https://patents.google.com/patent/US20260093994A1/en">optimization of attention layers</a>
+                                for million-context Gemini models under
                                 <a href="https://praneethnetrapalli.org/">Dr. Praneeth Netrapalli</a>.
+                                Prior to that, I worked on supplementing LLMs with knowledge graphs and adversarially
+                                testing reasoning abilities of Visual LLMs.
+                                I owe my research interests in Language and Machine Learning to the many hackathons and
+                                competitions I took part in during my undergrad at IIT Guwahati, including several Kaggle
+                                wins, and second place finish in
+                                <a href="https://amazonmlchallenge.splashthat.com/">Amazon Machine learning challenge 2021</a>.
                             </p>
 
                             <p>
-
-                                Before that, I collaborated with <a href="https://vgupta123.github.io/">
-                                    Prof. Vivek Gupta </a> on supplementing LLMs with
-                                knowledge graphs and testing the reasoning abilities of Visual LLMs.
-                                I also spent a summer at <a
-                                    href="https://twitter.com/AmazonScience?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor">Amazon
-                                    Science</a>, modeling customer demographics through their behavioral
-                                history.
-                            </p>
-
-                            <p>
-
-                                I developed my interests in Machine learning and its applications during my undergrad at
-                                IIT Guwahati, where I participated in many hackathons and challenges.
-                                Along with numerous kaggle wins, my team
-                                also placed second
-                                in <a href="https://amazonmlchallenge.splashthat.com/">Amazon Machine learning challenge
-                                    2021</a>.
-
+                                I am broadly interested in designing new (often weird!) architectures and training
+                                objectives to unlock capabilities that existing approaches struggle to learn.
                             </p>
                         </td>
                     </tr>
                 </tbody>
             </table>
 
-            <br><br><br>
-
-
             <div class="mydescription">
 
-                <h2 id="news-and-timeline">News and Updates </h2>
-                <p class="updates-year">2025</p>
-                <ul>
-                    <li>
-                        August<br>
-                        Starting my PhD at New York University!
-                    </li>
-                    <li>
-                        Apr<br>
-                        Attending ICLR 2025 in Singapore! See you there!
-                    </li>
-                </ul>
-
-                <p class="updates-year">2024</p>
-                <ul>
-                    <li>
-                        Dec<br>
-                        Attending NeurIPS 2024 in Vancouver, Canada!
-                    </li>
-                    <li>
-                        Oct<br>
-                        Presenting <u>Time-Reversed LLMs</u>, an awesome work with <a
-                            href="https://research.google/people/karthikeyanshanmugam/?&type=google"> Karthikeyan</a>,
-                        <a href="https://research.google/people/108152/?&type=google">Arun</a>, <a
-                            href="https://x.com/imrahulmaddy?lang=en">Rahul</a> and <a
-                            href="https://scholar.google.com/citations?user=MOO12i0AAAAJ&hl=en">Sravanti</a> <br>
-                        Won the spotlight award at NeurIPS 2024! 🎉
-                    </li>
-                    <li>
-                        Sep<br>
-                        Presenting <u>FreeNets</u>, a short work with <a href="https://x.com/imrahulmaddy?lang=en">Rahul
-                            Madhavan</a>. <br>
-                        Accepted to <a href="https://openreview.net/forum?id=7vzuibBYfM#discussion">ICOMP 2024</a>! 🎉
-                    </li>
-                    <li>
-                        Aug<br>
-                        Presenting <u>FlowVQA</u>, work with <a
-                            href="https://www.linkedin.com/in/koseii/?originalSubdomain=in">Shubhankar Singh</a> and <a
-                            href="https://vgupta123.github.io/"> Prof. Vivek Gupta </a> <br>
-                        Accepted to <a href="https://aclanthology.org/2024.findings-acl.78/">ACL 2024 Findings!</a> 🎉
-                    </li>
-                    <li>
-                        Feb <br>
-                        Presenting <u>HiRE</u>, an inference efficiency approach developed with <a
-                            href="https://praneethnetrapalli.org/">Praneeth</a> and <a
-                            href="https://github.com/YashasSamaga">Yashas</a>. <i><a
-                                href="https://arxiv.org/abs/2402.09360">[Preprint]</a></i>
-                    </li>
-                </ul>
-
-
-
-                <p class="updates-year">2023</p>
-                <ul>
-                    <li>
-                        July <br>
-                        Joining Machine learning optimizations team at Google Research, India!
-                    </li>
-                </ul>
-
-                <p><a onclick="javascript:ShowHide('HiddenDiv')" id="see-more" style="color: black;"><i
-                            class="fas fa-caret-right"></i> &nbsp; See more </a></p>
-                <div class="mid" id="HiddenDiv" style="display: none;">
-                    <p class="updates-year">2022</p>
-                    <ul>
-                        <li>
-                            Nov <br>
-                            Finished 38th (Silver Region) in <a
-                                href="https://www.kaggle.com/competitions/rsna-2022-cervical-spine-fracture-detection/leaderboard"
-                                class="text-dark">RSNA 2022 Cervical Spine Fracture Detection</a> on Kaggle.
-                        </li>
-                        <li>
-                            Oct <br>
-                            Finished 27th (Silver Region) in <a
-                                href="https://www.kaggle.com/competitions/mayo-clinic-strip-ai/overview"
-                                class="text-dark">Mayo
-                                Strip AI Competition </a> on Kaggle with a big shakeup :)
-                        </li>
-                        <li>
-                            July <br>
-                            Became Kaggle Notebooks Master! <a href="https://www.kaggle.com/yerramvarun"
-                                class="text-dark">Profile</a>
-                        </li>
-                        <li>
-                            May <br>
-                            Joined Amazon Science as an Applied Scientist Intern at Bangalore! <br>
-                            Won the best paper award at DeeLIO Workshop @ ACL 2022 for my work with Vivek Gupta!
-                        </li>
-                        <li>
-                            April <br>
-                            Published my work with Hiroyuki Takeshita and Yuji Iwahori in <a
-                                href="https://www.mdpi.com/journal/jimaging" class="text-dark">Journal of Imaging, MDPI
-                            </a><br>
-                            My Team won Silver Medal <i class="fa-solid fa-medal"></i> at Inter IIT Tech Meet 10.0
-                            organized
-                            by
-                            IIT Kharagpur!
-                        </li>
-                    </ul>
-
-
-                    <p class="updates-year">2021</p>
-                    <ul>
-                        <li>
-                            Dec<br> Finished in Top 8% (Bronze Region) in <a
-                                href="https://www.kaggle.com/competitions/sartorius-cell-instance-segmentation/leaderboard"
-                                class="text-dark">Sartorius-Cell Instance Segmentation Competition </a> on Kaggle
-                        </li>
-                        <li>
-                            Oct<br> Conducted a <a
-                                href="https://www.youtube.com/watch?v=oE09cwlRRTQ&ab_channel=usharengaraju">workshop</a>
-                            on
-                            the
-                            basics of Transformer architecture at MLTechFest'21 organized by Tensorflow User Group
-                            (Mysuru)
-                            (<a href="https://www.meetup.com/TFUG-Mysuru/">Meetup!</a>) &
-                            Google Developer's Group (Mysuru) (<a
-                                href="https://gdg.community.dev/gdg-mysuru/">Website</a>).
-                        </li>
-                        <li>
-                            Sep<br> Conducted a Workshop <a
-                                href="https://www.youtube.com/watch?v=H3shAnnO0zQ&ab_channel=IEEEAPSIT">session</a> on
-                            Computer
-                            vision - OpenCV basics - by IEEE SFIT & IEEE APSIT.
-                        </li>
-                        <li>
-                            Aug<br> National Runner up at <a
-                                href="https://amazonmlchallenge.splashthat.com/" class="text-dark">Amazon Machine
-                                learning
-                                challenge 2021</a>.
-                        </li>
-                        <li>
-                            May<br> Started as a Research Intern under Yuji Iwahori, Hiroyuki Takeshita
-                            and
-                            Yoshitsugu Hayashi at Chubu University, Kasugai, Japan.
-                        </li>
-                        <li>
-                            April<br> Started as the Secretary of <a
-                                href="https://www.iitg.ac.in/sa/ai/#/about">IITG.ai</a>, AI Community of IIT Guwahati.
-                            <br>
-                            Won Silver Medal <i class="fa-solid fa-medal"></i> at Inter IIT Tech Meet 9.0 organized by
-                            IIT
-                            Kharagpur!
-                        </li>
-                    </ul>
+                <h2 class="section-heading">Selected Publications</h2>
+                <div class="paper-list">
+                    <div class="paper">
+                        <a class="paper-title" href="https://arxiv.org/abs/2607.16972">Training Continuous Chain of Thought Models: A Tale of Two Regimes</a><br>
+                        <span class="paper-authors"><b>Varun Yerram</b>, He He, Eunsol Choi</span><br>
+                        <span class="paper-venue"><b>TMLR 2026</b>; AdaptFM Workshop @ ICML 2026</span>
+                    </div>
+                    <div class="paper">
+                        <a class="paper-title" href="https://arxiv.org/pdf/2612.09361">Learning to Assign Credit in Hindsight for Long-Horizon Agents</a><br>
+                        <span class="paper-authors"><b>Varun Yerram</b>, Gaurav Gupta, Lecheng Kong, Abhijeet Awasthi, Luke Huan, Narayanan Sadagopan</span><br>
+                        <span class="paper-venue"><b>Preprint 2026</b></span><br>
+                        <span class="paper-note">Work done during an internship at AWS AI Labs (Summer 2026).</span>
+                    </div>
+                    <div class="paper">
+                        <a class="paper-title" href="https://openreview.net/forum?id=nY0BrZdqLt">Time-Reversal Provides Unsupervised Feedback to LLMs</a><br>
+                        <span class="paper-authors"><b>Varun Yerram*</b>, Rahul Madhavan*, Sravanti Addepalli*, Arun Suggala, Karthikeyan Shanmugam, Prateek Jain</span><br>
+                        <span class="paper-venue"><b>NeurIPS 2024</b> (<span class="paper-award">Spotlight</span>)</span>
+                    </div>
+                    <div class="paper">
+                        <a class="paper-title" href="https://arxiv.org/abs/2507.06261">Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities</a><br>
+                        <span class="paper-authors">Gemini Team (contributor)</span><br>
+                        <span class="paper-venue"><b>Google DeepMind Technical Report 2025</b></span>
+                    </div>
+                    <div class="paper">
+                        <a class="paper-title" href="https://openreview.net/forum?id=0YdEK1Dnbn">Does Safety Training of LLMs Generalize to Semantically Related Natural Prompts?</a><br>
+                        <span class="paper-authors">Sravanti Addepalli, <b>Varun Yerram</b>, Arun Suggala, Karthikeyan Shanmugam, Prateek Jain</span><br>
+                        <span class="paper-venue"><b>ICLR 2025</b>; SafeGenAI Workshop @ NeurIPS 2024</span>
+                    </div>
+                    <div class="paper">
+                        <a class="paper-title" href="https://arxiv.org/abs/2402.09360">HiRE: High Recall Approximate Top-k Estimation for Efficient LLM Inference</a><br>
+                        <span class="paper-authors">Yashas Samaga B L*, <b>Varun Yerram*</b>, Chong You, Srinadh Bhojanapalli, Sanjiv Kumar, Prateek Jain, Praneeth Netrapalli</span><br>
+                        <span class="paper-venue"><b>Preprint 2024</b></span>
+                    </div>
+                    <div class="paper">
+                        <a class="paper-title" href="https://openreview.net/forum?id=izqZ1Crpjz&noteId=iUO4Db5d2b">Faster Approximate Top-K: Harnessing the Full Power of Two Stages</a><br>
+                        <span class="paper-authors">Yashas Samaga, <b>Varun Yerram</b>, Spandana Raj Babbula, Prateek Jain, Praneeth Netrapalli</span><br>
+                        <span class="paper-venue"><b>TMLR 2026</b></span>
+                    </div>
+                    <div class="paper">
+                        <a class="paper-title" href="https://aclanthology.org/2022.deelio-1.7/">Trans-KBLSTM: An External Knowledge Enhanced Transformer Bi-LSTM Model for Tabular Reasoning</a><br>
+                        <span class="paper-authors"><b>Varun Yerram</b>, Aayush Sharma, Vivek Gupta</span><br>
+                        <span class="paper-venue"><b>DeeLIO Workshop @ ACL 2022</b> (<span class="paper-award">Best Paper Award</span>)</span>
+                    </div>
                 </div>
+                <p>For a full list, see <a href="https://scholar.google.com/citations?user=35fB7IIAAAAJ&hl=en">Google Scholar</a>.</p>
 
             </div>
 

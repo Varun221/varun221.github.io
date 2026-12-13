@@ -19,18 +19,7 @@ function printLetterByLetter(destination, message, speed) {
 }
 
 
-function ShowHide(divId) {
-    if (document.getElementById(divId).style.display == 'none') {
-        document.getElementById(divId).style.display = 'block';
-    }
-    else {
-        document.getElementById(divId).style.display = 'none';
-    }
-}
-
-
 // Get elements or create dummy ones if they don't exist
-const see_more = document.getElementById("see-more") || { style: {} };
 const dark_toggle = document.getElementById("dark-toggle") || { style: {} };
 const myphoto = document.getElementById("myphoto") || { src: "" };
 
@@ -39,9 +28,8 @@ const myphoto = document.getElementById("myphoto") || { src: "" };
 if (localStorage.getItem("theme") === "dark") {
     document.body.classList.add("dark-mode");
 
-    see_more.style.color = "white";
     dark_toggle.style.color = "white";
-    myphoto.src = "assets/profile_lowbright.png";
+    myphoto.src = "assets/profile_nyc_lowbright.jpg";
 }
 
 
@@ -51,9 +39,8 @@ function toggleDarkMode() {
     const theme = document.body.classList.contains("dark-mode") ? "dark" : "light";
     localStorage.setItem("theme", theme);
 
-    see_more.style.color = (theme == 'dark') ? 'white' : 'black';
     dark_toggle.style.color = (theme == 'dark') ? 'white' : 'black';
-    myphoto.src = (theme == 'dark') ? "assets/profile_lowbright.png" : "assets/profile.png";
+    myphoto.src = (theme == 'dark') ? "assets/profile_nyc_lowbright.jpg" : "assets/profile_nyc.jpg";
 
 }
 
